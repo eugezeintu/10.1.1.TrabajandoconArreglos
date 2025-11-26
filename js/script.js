@@ -37,7 +37,9 @@ function showList(array) {
 }
 
 const filtrados = strangeArray.filter(s=> typeof s === "string");
-const filtradosyordenados = filtrados.sort();
+const filtradosyordenados = filtrados.sort(function(a, b){
+ return a.localeCompare(b);
+});
 
 document.addEventListener("DOMContentLoaded", (e) => {
   // Escribe tu solución aquí
